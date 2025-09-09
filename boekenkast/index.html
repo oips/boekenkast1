@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boek Toevoegen</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10">
+        <div class="card">
+          <div class="card-header text-center">
+            <h1 class="mb-0">
+              <i class="bi bi-book-fill me-3"></i>
+              Nieuw Boek Toevoegen
+            </h1>
+            <p class="mb-0 mt-2 opacity-90">Voeg een nieuw boek toe aan je collectie</p>
+          </div>
+          <div class="card-body p-4">
+            <form id="boekForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="titel" class="form-label">
+                    <i class="bi bi-card-text me-2"></i>Titel
+                  </label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-book"></i>
+                    </span>
+                    <input type="text" class="form-control" id="titel" placeholder="Voer de boektitel in" required>
+                  </div>
+                </div>
+                
+                <div class="col-md-6 mb-3">
+                  <label for="auteur" class="form-label">
+                    <i class="bi bi-person-fill me-2"></i>Auteur
+                  </label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-pen"></i>
+                    </span>
+                    <input type="text" class="form-control" id="auteur" placeholder="Naam van de auteur" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="genre" class="form-label">
+                    <i class="bi bi-tags-fill me-2"></i>Genre
+                  </label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-bookmark"></i>
+                    </span>
+                    <input type="text" class="form-control" id="genre" placeholder="Bijv. Roman, Thriller, Sci-fi">
+                  </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                  <label for="plek" class="form-label">
+                    <i class="bi bi-geo-alt-fill me-2"></i>Plek in kast
+                  </label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-house"></i>
+                    </span>
+                    <input type="text" class="form-control" id="plek" placeholder="Bijv. Plank 2, Sectie A">
+                  </div>
+                </div>
+              </div>
+              
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  <i class="bi bi-check-circle me-2"></i>
+                  Boek Opslaan
+                </button>
+              </div>
+              
+              <div class="alert alert-success success-message" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                Boek succesvol toegevoegd!
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="container mt-5">
+    <h2 class="text-white mb-4">
+      <i class="bi bi-bookshelf me-2"></i>Mijn Boekenkast
+    </h2>
+    <div id="boekenkast"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
